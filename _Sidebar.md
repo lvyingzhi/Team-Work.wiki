@@ -1,6 +1,6 @@
 ## 项目介绍
 * [项目目标](https://github.com/lvyingzhi/Team-Work.wiki.git)
-* [成员介绍]()
+* [成员介绍](https://github.com/lvyingzhi/Team-Work.wiki.git)
 ## 项目计划
 * [里程碑]()
 * [迭代计划]()
