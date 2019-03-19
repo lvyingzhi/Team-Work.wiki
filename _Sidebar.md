@@ -1,6 +1,6 @@
 ## 项目介绍
-* [项目目标](https://github.com/lvyingzhi/Team-Work.wiki.git)
-* [成员介绍](https://github.com/lvyingzhi/Team-Work.wiki.git)
+* [项目目标](https://github.com/lvyingzhi/Team-Work/wiki/%E9%A1%B9%E7%9B%AE%E4%BB%8B%E7%BB%8D)
+* [成员介绍](https://github.com/lvyingzhi/Team-Work/wiki/%E9%A1%B9%E7%9B%AE%E4%BB%8B%E7%BB%8D)
 ## 项目计划
 * [里程碑](https://github.com/lvyingzhi/Team-Work/wiki/%E9%A1%B9%E7%9B%AE%E8%AE%A1%E5%88%92)
 * [迭代计划](https://github.com/lvyingzhi/Team-Work/wiki/%E9%A1%B9%E7%9B%AE%E8%AE%A1%E5%88%92)
